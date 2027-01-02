@@ -7,11 +7,14 @@ license = "GPL-3.0-or-later"
 homepage = "https://github.com/YukariExpress/pythia_gata"
 
 [dependencies]
-teloxide = { version = "=0.17.0", features = ["full"] }
-rand_core = "=0.10.1"
-chacha20 = { version = "=0.10.2", features = ["rng"] }
+teloxide = { version = "=0.17.0", default-features = false }
 sha2 = "=0.11.3"
 tokio = { version = "=1.55.1", features = ["full"] }
 pretty_env_logger = "=0.6.0"
 log = "=0.4.35"
 axum = "=0.8.9"
+serde_json = "=1.0.158"
+subtle = "=2.6.1"
+
+[dev-dependencies]
+tower = { version = "=0.5.3", features = ["util"] }
