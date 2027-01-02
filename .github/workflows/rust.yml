@@ -28,6 +28,9 @@ jobs:
 
   linting:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      checks: write
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
@@ -39,7 +42,7 @@ jobs:
           components: clippy
 
       - name: Lint with clippy
-        uses: actions-rs/clippy-check@v1
+        uses: auguwu/clippy-action@1.5.0
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 
